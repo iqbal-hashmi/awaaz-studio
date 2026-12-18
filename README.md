@@ -64,7 +64,7 @@ Output audio is saved in `Documents\Awaaz Studio Output`.
 
 ## 👤 Developer
 
-**Iqbal Hassan** · [GitHub @IqbalHasHmii](https://github.com/IqbalHasHmii)
+**Iqbal Hassan** · [GitHub @iqbal-hashmi](https://github.com/iqbal-hashmi)
 
 Also available on [OpenBuild Hub](https://openbuildhub.vercel.app/explore).
 
